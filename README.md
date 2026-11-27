@@ -43,8 +43,6 @@ My main interests include:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=madebykarol&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=9ca3af&icon_color=ffffff" height="160" />
-
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=madebykarol&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=9ca3af" height="160" />
 
 <br />
