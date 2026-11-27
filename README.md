@@ -33,10 +33,11 @@ My main interests include:
 
 ## Currently working with
 
+- Discord Bots and automation
 - Python application development
 - Neural networks and deep learning
 - Backend architecture
-- Local LLM experimentation
+- Local LLM experiments
 
 ---
 
