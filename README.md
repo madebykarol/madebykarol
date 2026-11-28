@@ -47,6 +47,4 @@ My main interests include:
 
 <br />
 
-<sub>Built with curiosity. Driven by code.</sub>
-
 </div>
