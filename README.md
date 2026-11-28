@@ -1,6 +1,6 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=150&section=header&text=madebykarol&fontSize=46&fontColor=ffffff&fontAlignY=45&desc=Python%20%7C%20Backend%20%7C%20AI%2FML&descAlignY=70&descSize=14&descColor=9ca3af" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=150&section=header&text=Karol&fontSize=46&fontColor=ffffff&fontAlignY=45&desc=Python%20%7C%20Backend%20%7C%20AI%2FML&descAlignY=70&descSize=14&descColor=9ca3af" />
 
 ### Hey, I'm Karol.
 
