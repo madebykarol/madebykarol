@@ -16,28 +16,15 @@ Developing Discord bots & automation with Python. Interested in AI/ML and backen
 
 I'm a Python developer interested in building software, automation systems and intelligent applications.
 
-My main interests include:
-
-- Discord bot development and automation
-- Backend development and API design
-- Machine Learning and neural networks
-- Experimenting with custom implementations of ML concepts
-
-## Tech Stack
+## Tech & Interests
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,sqlite,docker,linux,git,github,pytorch&theme=dark" />
 </p>
 
-**Also working with:** NumPy · discord.py · PyTorch · Ollama
+**Technologies:** Python · discord.py · NumPy · PyTorch · Ollama · SQLite
 
-## Currently working with
-
-- Discord Bots and automation
-- Python application development
-- Neural networks and deep learning
-- Backend architecture
-- Local LLM experiments
+**Interests:** Machine Learning · Neural Networks · LLMs · Automation · Backend Development
 
 ---
 
