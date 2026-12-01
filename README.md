@@ -4,7 +4,7 @@
 
 ### Hey, I'm Karol.
 
-Developing Discord bots & automation with Python. Interested in AI/ML and backend engineering.
+Developing Discord bots & automation with Python. Interested in AI/ML and backend.
 
 [Repositories](https://github.com/madebykarol?tab=repositories) · [GitHub](https://github.com/madebykarol)
 
